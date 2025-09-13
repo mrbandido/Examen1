@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.logo{
+    background-color: red;
+}
+html,body{
+    margin:0;
+    padding:0;
+}
+article{
+    width: 10px;
+    margin:0;
+    padding:0;
+    text-align: center;
+}
+nav{
+    width:50px;
+    
+    background-color: red;
+    background-image: linear-gradient(to bottom,red,white);
+}
+.masinfo{
+    color: blue;
+    text-align: center;
+    border-color: white;
+}
